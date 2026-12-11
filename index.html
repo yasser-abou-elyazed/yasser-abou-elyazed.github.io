@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ياسر أبو اليزيد — ترجمة مصرفية وفيديو عربي</title>
+<meta name="description" content="ترجمة المستندات المصرفية والمالية من الإنجليزية إلى العربية، ومراجعة الترجمة، وإنتاج فيديو قصير عربي. خبرة أربع سنوات في عمليات البنك الأهلي المصري.">
+<meta property="og:title" content="ياسر أبو اليزيد — ترجمة مصرفية وفيديو عربي">
+<meta property="og:description" content="ترجمة المستندات المصرفية والمالية، مراجعة الترجمة، محتوى مالي عربي، وإنتاج فيديو قصير. خبرة عملية في عمليات البنك الأهلي المصري.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2310233a'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23c9a86a' text-anchor='middle'%3EYA%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#10233a; --ink:#1b2a3a; --muted:#5d6b7a; --gold:#9a7b45;
+  --cream:#faf8f4; --paper:#ffffff; --line:#e3ddd2; --soft:#f3efe7;
+  --ar:"Segoe UI","Noto Naskh Arabic","Traditional Arabic",Tahoma,system-ui,sans-serif;
+  --en:"Segoe UI",Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--ar);font-size:17px;line-height:1.85;
+  text-rendering:optimizeLegibility;
+}
+html[lang="en"] body{font-family:var(--en);line-height:1.7}
+img{max-width:100%;display:block}
+a{color:var(--navy)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;right:-9999px}
+.skip:focus{right:12px;top:12px;background:var(--navy);color:#fff;padding:8px 14px;border-radius:6px;z-index:9}
+
+/* header */
+header.site{border-bottom:1px solid var(--line);background:rgba(255,255,255,.96);position:sticky;top:0;z-index:5}
+.bar{display:flex;align-items:center;gap:18px;justify-content:space-between;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-weight:700;letter-spacing:.2px}
+.mark{width:34px;height:34px;border-radius:9px;background:var(--navy);color:#c9a86a;display:grid;place-items:center;font-family:Georgia,serif;font-size:14px;letter-spacing:.5px}
+nav.links{display:flex;gap:20px;font-size:15px}
+nav.links a{color:var(--muted);text-decoration:none;padding:4px 0;border-bottom:1px solid transparent}
+nav.links a:hover{color:var(--navy);border-bottom-color:var(--gold)}
+.lang{border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer;font-family:inherit;white-space:nowrap}
+.lang:hover{border-color:var(--gold)}
+@media(max-width:760px){nav.links{display:none}}
+
+/* hero */
+.hero{padding:56px 0 40px;background:linear-gradient(180deg,var(--cream),#fff)}
+.hero-grid{display:grid;grid-template-columns:1.55fr .45fr;gap:44px;align-items:center}
+.kicker{font-size:13px;letter-spacing:1.4px;color:var(--gold);text-transform:uppercase;margin:0 0 14px}
+h1{font-size:clamp(1.95rem,4.4vw,3.15rem);line-height:1.28;margin:0 0 18px;color:var(--navy);letter-spacing:-.2px}
+.lead{font-size:1.08rem;color:#33465c;margin:0 0 24px;max-width:44em}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
+.badges li{border:1px solid #d9cfbd;color:#4a3c25;background:#fff;border-radius:999px;padding:5px 13px;font-size:13.5px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:10px;text-decoration:none;font-size:15.5px;font-weight:600;border:1px solid transparent}
+.btn.primary{background:var(--navy);color:#fff}
+.btn.primary:hover{background:#183454}
+.btn.ghost{border-color:#cfc5b3;color:var(--navy);background:#fff}
+.btn.ghost:hover{border-color:var(--gold)}
+.portrait{justify-self:center;margin:0}
+.portrait img{width:210px;height:210px;border-radius:50%;object-fit:cover;object-position:50% 22%;box-shadow:0 14px 34px rgba(16,35,58,.16);background:#fff}
+.mono{width:190px;height:190px;border-radius:50%;background:var(--navy);color:#e8d7b4;display:grid;place-items:center;font-family:Georgia,serif;font-size:52px;letter-spacing:2px;box-shadow:0 12px 30px rgba(16,35,58,.14)}
+.portrait figcaption{text-align:center;font-size:12.5px;color:var(--muted);margin-top:12px}
+@media(max-width:860px){
+  .hero{padding:36px 0 28px}
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .portrait{order:-1;justify-self:start}
+  .portrait img{width:88px;height:88px}
+  .mono{width:92px;height:92px;font-size:26px}
+  .portrait figcaption{display:none}
+}
+
+/* trust strip */
+.strip{background:var(--navy);color:#e7ecf2}
+.strip ul{display:grid;grid-template-columns:repeat(4,1fr);gap:0;list-style:none;margin:0;padding:22px 0}
+.strip li{padding:0 18px;border-inline-start:1px solid rgba(255,255,255,.14);font-size:14px;line-height:1.6}
+.strip li:first-child{border:0;padding-inline-start:0}
+.strip b{display:block;color:#fff;font-size:15.5px;margin-bottom:2px}
+.strip span{color:#b9c6d4}
+@media(max-width:860px){
+  .strip ul{grid-template-columns:1fr 1fr;padding:16px 0}
+  .strip li{padding:10px 14px;border:0}
+  .strip li:nth-child(odd){padding-inline-start:0}
+}
+
+/* sections */
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border:0}
+h2{font-size:clamp(1.35rem,2.6vw,1.75rem);margin:0 0 8px;color:var(--navy)}
+h2 .num{display:block;font-size:12px;letter-spacing:1.6px;color:var(--gold);margin-bottom:6px;font-weight:600}
+.sub{color:var(--muted);margin:0 0 30px;max-width:46em;font-size:15.5px}
+h3{font-size:1.06rem;margin:0 0 8px;color:var(--navy)}
+
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:26px 34px}
+.card{border-top:2px solid var(--navy);padding-top:16px}
+.card p{margin:0;color:#3c4c5e;font-size:15.5px}
+.card.wide{grid-column:1/-1;border-top-color:var(--gold)}
+@media(max-width:760px){.cards{grid-template-columns:1fr;gap:22px}}
+
+/* samples */
+details.sample{border:1px solid var(--line);border-radius:12px;background:#fff;margin:0 0 14px;overflow:hidden}
+details.sample[open]{box-shadow:0 10px 26px rgba(16,35,58,.06)}
+details.sample summary{cursor:pointer;padding:16px 18px;list-style:none;display:flex;gap:14px;align-items:baseline;justify-content:space-between}
+details.sample summary::-webkit-details-marker{display:none}
+details.sample summary .t{font-weight:700;color:var(--navy);font-size:16px}
+details.sample summary .k{font-size:12.5px;color:var(--gold);white-space:nowrap;letter-spacing:.4px}
+.sample-body{padding:0 18px 20px}
+.src{background:var(--soft);border-inline-start:3px solid #c9bfae;border-radius:6px;padding:16px 18px;margin:0 0 16px;direction:ltr;text-align:left;font-family:Georgia,"Times New Roman",serif;font-size:14.5px;line-height:1.62;color:#2b3a4a}
+.src .lbl,.tgt .lbl{display:block;font-family:var(--en);font-size:10.5px;letter-spacing:1.1px;text-transform:uppercase;color:#8a7c63;margin-bottom:8px}
+.tgt p{margin:0 0 10px;font-size:15.5px}
+.tgt p:last-child{margin-bottom:0}
+.note{background:#fbf9f5;border:1px solid var(--line);border-radius:8px;padding:13px 16px;font-size:14px;color:#4a5a6b;margin-top:14px}
+.note b{color:var(--navy)}
+
+table{width:100%;border-collapse:collapse;font-size:15px}
+table.terms{direction:ltr}
+table.terms th{font-weight:400;font-size:12.5px;color:var(--muted);letter-spacing:.6px;padding:0 0 10px;border-bottom:1px solid var(--navy)}
+table.terms th.h-en{text-align:left;width:50%}
+table.terms th.h-ar{text-align:right;width:50%;font-family:var(--ar)}
+table.terms td{padding:9px 0;border-bottom:1px solid #eee8dd;vertical-align:top}
+table.terms td.en{direction:ltr;text-align:left;font-family:Georgia,serif;color:#3c4c5e;padding-inline-end:18px}
+table.terms td.ar{direction:rtl;text-align:right;font-family:var(--ar);padding-inline-start:18px}
+.terms-wrap{margin-top:30px}
+.table-scroll{overflow-x:auto}
+
+.video-box{margin-top:30px;background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.video-box p{margin:0 0 10px;font-size:15px;color:#3c4c5e}
+.video-box a{color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold)}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;margin:14px 0 0;font-size:14.5px;color:#3c4c5e}
+.specs div b{display:block;color:var(--navy);font-size:13px;letter-spacing:.4px;margin-bottom:2px}
+@media(max-width:640px){.specs{grid-template-columns:1fr}}
+
+/* steps */
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:22px 34px}
+ol.steps li{counter-increment:s;position:relative;padding-inline-start:44px;font-size:15.5px;color:#3c4c5e}
+ol.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;inset-inline-start:0;top:2px;font-family:Georgia,serif;font-size:15px;color:var(--gold);border:1px solid #d9cfbd;border-radius:50%;width:30px;height:30px;display:grid;place-items:center}
+ol.steps b{color:var(--navy)}
+@media(max-width:760px){ol.steps{grid-template-columns:1fr}}
+
+/* prices */
+.price-table td{padding:14px 0;border-bottom:1px solid #eee8dd;vertical-align:top}
+.price-table td.svc{font-weight:600;color:var(--navy);width:44%}
+.price-table td.amt{color:#3c4c5e}
+.price-table td.amt b{color:var(--navy);font-size:1.05rem}
+.price-note{font-size:13.5px;color:var(--muted);margin-top:14px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:start}
+.contact-list{list-style:none;margin:0;padding:0;font-size:15.5px}
+.contact-list li{padding:12px 0;border-bottom:1px solid #eee8dd;display:flex;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.contact-list .k{color:var(--muted);font-size:13.5px}
+.contact-list .v{direction:ltr;font-family:var(--en)}
+.big-cta{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:24px}
+.big-cta p{margin:0 0 16px;font-size:15px;color:#3c4c5e}
+@media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+
+footer{padding:30px 0 44px;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><span class="mark">YA</span><span id="brandname">ياسر أبو اليزيد</span></a>
+    <nav class="links" id="nav-ar">
+      <a href="#services">الخدمات</a>
+      <a href="#samples">النماذج</a>
+      <a href="#work">طريقة العمل</a>
+      <a href="#prices">الأسعار</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <nav class="links" id="nav-en" hidden>
+      <a href="#services">Services</a>
+      <a href="#samples">Samples</a>
+      <a href="#work">How I work</a>
+      <a href="#prices">Prices</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="lang" id="langbtn" type="button">English</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ ARABIC ============ -->
+<div id="lang-ar">
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">ترجمة مصرفية · محتوى مالي · فيديو عربي</p>
+        <h1>ترجمة المستندات المصرفية بدقّة من يعمل فيها، وفيديو عربي يوقف التمرير.</h1>
+        <p class="lead">أعمل في عمليات البنك الأهلي المصري منذ سبتمبر 2022، وأتعامل يوميًا مع شكاوى العملاء المتصاعدة واعتراضات البطاقات تحت تعليمات البنك المركزي المصري. من هنا جاء أساس شغلي في الترجمة: النص المصرفي لا يُترجم كلمة بكلمة، بل بمصطلحه الدقيق وبما يترتب عليه من أثر. وأُنتج فيديو رأسيًا عربيًا من الفكرة إلى الملف النهائي.</p>
+        <ul class="badges">
+          <li>عربي — لغة أم</li>
+          <li>إنجليزي — B2، عمل يومي</li>
+          <li>مكافحة غسل الأموال وفحص العقوبات</li>
+          <li>القاهرة · عمل عن بُعد</li>
+        </ul>
+        <div class="cta">
+          <a class="btn primary" href="https://wa.me/201142238253" target="_blank" rel="noopener">كلّمني على واتساب</a>
+          <a class="btn ghost" href="mailto:yasserabouelyazed@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9">ابعت إيميل</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="portrait.jpg" width="480" height="480" alt="ياسر أبو اليزيد" decoding="async">
+        <figcaption>ياسر أبو اليزيد<br>Yasser Abou ElYazed</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="wrap">
+      <ul>
+        <li><b>4 سنوات</b><span>عمليات في البنك الأهلي المصري</span></li>
+        <li><b>بكالوريوس تجارة</b><span>محاسبة — جامعة القاهرة، بتقدير جيد جدًا مع مرتبة الشرف</span></li>
+        <li><b>شهادة EBI</b><span>المعهد المصرفي المصري — الائتمان والمنشآت الصغيرة</span></li>
+        <li><b>AML وفحص العقوبات</b><span>World AML Academy، 2026</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2><span class="num">01</span>ما أقدمه</h2>
+      <p class="sub">خدمات مبنية على عمل يومي حقيقي في بنك، لا على قراءة نظرية للمصطلح.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>ترجمة مصرفية ومالية — إنجليزي إلى عربي</h3>
+          <p>تعاميم وتعليمات رقابية، إيضاحات القوائم المالية، خطابات الشكاوى ورد المبلغ، سياسات وإجراءات داخلية، تقارير ومراسلات. المصطلح واحد من أول صفحة إلى آخرها، والأرقام والتواريخ تُقابل بالمصدر.</p>
+        </div>
+        <div class="card">
+          <h3>مراجعة وتدقيق ترجمة</h3>
+          <p>مقارنة النص المترجم بالمصدر سطرًا بسطر: المصطلح، الرقم، المبلغ، التاريخ، واسم الجهة. مع ضبط اتجاه النص العربي وأرقامه وصياغة الجملة التي لا تُقرأ كما ينبغي.</p>
+        </div>
+        <div class="card">
+          <h3>كتابة محتوى مالي بالعربية</h3>
+          <p>مقالات وشروحات وتقارير مالية بالعربية لغير المتخصص: تعريف بالمنتج، شرح إجراء، أو تبسيط تقرير. مبنية على مصادر، وبلا مبالغة ولا وعود.</p>
+        </div>
+        <div class="card">
+          <h3>إنتاج فيديو قصير عربي</h3>
+          <p>من الفكرة والسكربت إلى المشاهد والمونتاج والكابشن المحروق، مع ترجمة إنجليزية للمصطلح الديني أو المالي تُراجع قبل التسليم. رأسي 9:16، من 45 إلى 90 ثانية.</p>
+        </div>
+        <div class="card wide">
+          <h3>دعم عمليات مصرفية</h3>
+          <p>معالجة الشكاوى المتصاعدة، وتجهيز اعتراضات معاملات البطاقات وطلبات رد المبلغ (Chargeback)، وصياغة الردود المكتوبة وفق التعليمات الرقابية — للبنوك وشركات المدفوعات والمتاجر التي تتعامل مع نزاعات البطاقات.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="samples">
+    <div class="wrap">
+      <h2><span class="num">02</span>نماذج من الشغل</h2>
+      <p class="sub">ثلاثة نصوص إنجليزية كتبتها خصيصًا للعرض على غرار المستندات التي أتعامل معها يوميًا، ومعها ترجمتي العربية وملاحظة على كل اختيار. النصوص ليست مستندات رسمية ولا صادرة عن أي بنك أو جهة، ولا تحمل أرقامًا أو توقيعات حقيقية.</p>
+
+      <details class="sample" open>
+        <summary><span class="t">نموذج 1 — تعليمات رقابية بشأن معالجة شكاوى العملاء</span><span class="k">EN → AR · تنظيمي</span></summary>
+        <div class="sample-body">
+          <div class="src">
+            <span class="lbl">Source — English</span>
+            Instruction — Handling of Customer Complaints<br>
+            To: All banks operating in the Arab Republic of Egypt<br>
+            Subject: Maximum periods for settling customer complaints<br><br>
+            With reference to the instructions on the protection of users of financial services, banks shall observe the following:<br>
+            1. Every complaint received through any channel shall be recorded in a central register on the day of receipt, and the complainant shall be given a unique reference number.<br>
+            2. Complaints shall be settled within fifteen working days of registration. Where settlement requires a longer period, the bank shall notify the complainant in writing before that period expires, stating the reasons and the expected date of settlement.<br>
+            3. Complaints referred by the Central Bank shall be answered within five working days of receipt of the referral, whether or not the complaint has already been closed.<br>
+            4. Banks shall submit to the Central Bank a quarterly report within fifteen days of the end of each quarter, showing the number of complaints received, settled and outstanding, classified by product and by channel.<br>
+            5. This instruction shall enter into force on the first day of the month following its publication.
+          </div>
+          <div class="tgt">
+            <span class="lbl">الترجمة — العربية</span>
+            <p>تعليمات بشأن معالجة شكاوى العملاء<br>إلى: جميع البنوك العاملة في جمهورية مصر العربية<br>الموضوع: الحدود الزمنية القصوى لتسوية شكاوى العملاء</p>
+            <p>بالإشارة إلى التعليمات الخاصة بحماية مستخدمي الخدمات المالية، يُطلب من البنوك مراعاة ما يلي:</p>
+            <p>١. تُقيَّد كل شكوى تُستلم عبر أي قناة في سجل مركزي في يوم استلامها، ويُمنح صاحب الشكوى رقمًا مرجعيًا فريدًا.</p>
+            <p>٢. تُسوَّى الشكاوى خلال خمسة عشر يوم عمل من تاريخ القيد. وإذا استلزمت التسوية مدة أطول، وجب على البنك إخطار صاحب الشكوى كتابيًا قبل انقضاء تلك المدة، مع بيان الأسباب والتاريخ المتوقع للتسوية.</p>
+            <p>٣. تُستجاب الشكاوى المحالة من البنك المركزي خلال خمسة أيام عمل من تاريخ استلام الإحالة، سواء أُغلقت الشكوى من قبل أم لم تُغلق.</p>
+            <p>٤. تُقدم البنوك إلى البنك المركزي تقريرًا ربع سنوي خلال خمسة عشر يومًا من نهاية كل ربع سنة، يتضمن عدد الشكاوى المستلمة والمُسوّاة والمعلقة، مصنفة حسب المنتج وحسب القناة.</p>
+            <p>٥. يُعمل بأحكام هذه التعليمات اعتبارًا من أول يوم من الشهر التالي لتاريخ نشرها.</p>
+          </div>
+          <div class="note"><b>لماذا هذه الترجمة:</b> «shall» في النص الرقابي التزام لا مستقبل، فتُرجمت بـ«يُطلب من» و«وجب» و«تُسوَّى» بحسب موضعها؛ و«working days» تُرجمت «أيام عمل» لأن المهلة تُحسب بأيام العمل لا التقويم؛ و«settled» تُرجمت «تُسوَّى» لا «تُحل» لأن التسوية في السياق المصرفي المصري هي إغلاق الشكوى نهائيًا.</div>
+        </div>
+      </details>
+
+      <details class="sample">
+        <summary><span class="t">نموذج 2 — خطاب اعتراض على معاملات بالبطاقة وطلب رد مبلغ</span><span class="k">EN → AR · مراسلات مصرفية</span></summary>
+        <div class="sample-body">
+          <div class="src">
+            <span class="lbl">Source — English</span>
+            Dear Sirs,<br>
+            Account: current account no. 0123-4567-8901<br>
+            Card: Visa debit ending 4417<br>
+            Subject: Dispute of transactions and request for chargeback<br><br>
+            I am writing to dispute three card transactions posted to my account on 14 November 2026, totalling EGP 18,400, which I did not authorise. The merchant, whose descriptor appears as “GLOBAL DIGITAL SVCS”, debited the card on 11, 12 and 14 November for amounts of EGP 6,000, EGP 5,900 and EGP 6,500.<br><br>
+            I contacted the bank’s call centre on 15 November and was given reference 4471982. I was told the matter would be investigated within ten working days, but I have received no response and the amounts remain debited.<br><br>
+            I therefore request that the transactions be treated as unauthorised, that provisional credit be applied while the investigation is under way, and that the matter be raised with the card scheme as a chargeback if the merchant does not substantiate the transactions within the prescribed period. I attach the statement pages and my written statement. Please confirm receipt in writing and provide a case reference.<br><br>
+            Yours faithfully,
+          </div>
+          <div class="tgt">
+            <span class="lbl">الترجمة — العربية</span>
+            <p>السادة/ البنك المحترمين،<br>الحساب: حساب جارٍ رقم 0123-4567-8901<br>البطاقة: بطاقة خصم فيزا تنتهي بالأرقام 4417<br>الموضوع: الاعتراض على معاملات بالبطاقة وطلب رد المبلغ</p>
+            <p>أتوجه إليكم بالاعتراض على ثلاث معاملات مسجلة على حسابي في 14 نوفمبر 2026 بإجمالي 18,400 جنيهًا مصريًا لم أُصرّح بها. وقد خصم التاجر، الذي يظهر وصفه في الكشف باسم «GLOBAL DIGITAL SVCS»، من البطاقة في 11 و12 و14 نوفمبر مبالغ 6,000 و5,900 و6,500 جنيه على الترتيب.</p>
+            <p>وقد تواصلت مع مركز الاتصال بالبنك في 15 نوفمبر وحصلت على الرقم المرجعي 4471982، وأُبلغت بأن الموضوع سيُبحث خلال عشرة أيام عمل، إلا أنني لم أتلقَّ أي رد، والمبالغ ما زالت مخصومة.</p>
+            <p>لذا أطلب اعتبار المعاملات غير مصرَّح بها، وإضافة رصيد مؤقت لحين انتهاء البحث، وإحالة الموضوع إلى نظام البطاقات كطلب رد مبلغ إذا لم يقدم التاجر ما يثبت صحة المعاملات خلال المدة المقررة. أُرفق صفحات الكشف وإفادة مكتوبة مني. برجاء تأكيد الاستلام كتابيًا وتزويدي برقم القضية.</p>
+            <p>وتفضلوا بقبول فائق الاحترام،</p>
+          </div>
+          <div class="note"><b>لماذا هذه الترجمة:</b> أُبقي المصطلح الإنجليزي «Chargeback» في العنوان إلى جانب «رد المبلغ» لأن العميل قد يقابل المصطلحين؛ و«provisional credit» تُرجم «رصيد مؤقت» وهو المصطلح المستخدم في البنوك المصرية؛ ورقم الحساب بفواصله بقي كما هو دون إعادة ترتيب، لأن اتجاه النص العربي يعكس ترتيب مجموعات الأرقام إن لم يُضبط يدويًا.</div>
+        </div>
+      </details>
+
+      <details class="sample">
+        <summary><span class="t">نموذج 3 — إيضاح من الإيضاحات المتممة للقوائم المالية</span><span class="k">EN → AR · تقارير مالية</span></summary>
+        <div class="sample-body">
+          <div class="src">
+            <span class="lbl">Source — English</span>
+            Note 14 — Impairment of credit facilities<br><br>
+            The Group applies a three-stage approach to the measurement of expected credit losses (ECL).<br>
+            Stage 1 comprises facilities that have not deteriorated significantly since initial recognition; a twelve-month ECL is recognised, amounting to EGP 1.24 billion at 31 December 2025 (2024: EGP 1.08 billion).<br>
+            Stage 2 comprises facilities that have deteriorated significantly but are not credit-impaired; lifetime ECL is recognised, amounting to EGP 3.61 billion (2024: EGP 3.35 billion).<br>
+            Stage 3 comprises facilities that are credit-impaired; lifetime ECL is recognised, amounting to EGP 5.92 billion (2024: EGP 6.10 billion). Interest income on Stage 3 facilities is calculated on the net carrying amount.<br>
+            The assessment of significant increase in credit risk is based on quantitative and qualitative indicators, including days past due of thirty days, restructuring, and deterioration in the obligor’s internal rating by two grades or more.<br>
+            The provision charge for the year amounted to EGP 1.15 billion (2024: EGP 0.94 billion), of which EGP 0.38 billion relates to new facilities and EGP 0.77 billion to the reassessment of existing exposures.
+          </div>
+          <div class="tgt">
+            <span class="lbl">الترجمة — العربية</span>
+            <p>إيضاح 14 — هبوط قيمة التسهيلات الائتمانية</p>
+            <p>تطبق المجموعة منهجًا من ثلاث مراحل لقياس الخسائر الائتمانية المتوقعة.</p>
+            <p>تشمل المرحلة الأولى التسهيلات التي لم يحدث لها تدهور جوهري منذ الاعتراف المبدئي، ويُعترف لها بخسائر ائتمانية متوقعة لمدة اثني عشر شهرًا بلغت 1.24 مليار جنيه في 31 ديسمبر 2025 (2024: 1.08 مليار جنيه).</p>
+            <p>وتشمل المرحلة الثانية التسهيلات التي حدث لها تدهور جوهري دون أن تكون متعثرة، ويُعترف لها بخسائر ائتمانية متوقعة على مدى العمر بلغت 3.61 مليار جنيه (2024: 3.35 مليار جنيه).</p>
+            <p>وتشمل المرحلة الثالثة التسهيلات المتعثرة، ويُعترف لها بخسائر ائتمانية متوقعة على مدى العمر بلغت 5.92 مليار جنيه (2024: 6.10 مليار جنيه)، ويُحسب إيراد الفوائد على تلك التسهيلات على أساس صافي القيمة الدفترية.</p>
+            <p>ويقوم تقييم الزيادة الجوهرية في المخاطر الائتمانية على مؤشرات كمية ونوعية، منها تجاوز مدة السداد ثلاثين يومًا، وإعادة الهيكلة، وانخفاض التصنيف الداخلي للعميل بدرجتين أو أكثر.</p>
+            <p>وقد بلغ عبء المخصصات عن السنة 1.15 مليار جنيه (2024: 0.94 مليار جنيه)، منه 0.38 مليار جنيه عن تسهيلات جديدة و0.77 مليار جنيه عن إعادة تقييم التعرضات القائمة.</p>
+          </div>
+          <div class="note"><b>لماذا هذه الترجمة:</b> «Impairment» تُرجم «هبوط القيمة» وهو المصطلح المعتمد في المعايير المصرية والدولية؛ و«credit-impaired» تُرجم «متعثرة» لا «ضعيفة ائتمانيًا»؛ و«lifetime ECL» تُرجم «على مدى العمر»؛ وأُبقيت الأرقام والمبالغ بالأرقام اللاتينية كما في القوائم المصرية، مع الحفاظ على صيغة السنة المقارنة بين قوسين.</div>
+        </div>
+      </details>
+
+      <div class="terms-wrap">
+        <h3>مصطلحات أعمل بها</h3>
+        <p class="sub" style="margin-bottom:16px">عيّنة من جدول المصطلحات الذي أُرفقه مع أي مشروع مصرفي أو مالي، حتى يبقى المصطلح واحدًا من أول صفحة إلى آخرها.</p>
+        <div class="table-scroll">
+          <table class="terms">
+            <thead><tr><th class="h-en">English</th><th class="h-ar">العربية</th></tr></thead>
+            <tbody>
+            <tr><td class="en">Chargeback</td><td class="ar">رد المبلغ (Chargeback)</td></tr>
+            <tr><td class="en">Provisional credit</td><td class="ar">رصيد مؤقت</td></tr>
+            <tr><td class="en">Expected credit loss (ECL)</td><td class="ar">الخسائر الائتمانية المتوقعة</td></tr>
+            <tr><td class="en">Impairment</td><td class="ar">هبوط القيمة</td></tr>
+            <tr><td class="en">Credit-impaired</td><td class="ar">متعثرة</td></tr>
+            <tr><td class="en">Days past due</td><td class="ar">مدة تجاوز السداد</td></tr>
+            <tr><td class="en">Sanctions screening</td><td class="ar">فحص قوائم العقوبات</td></tr>
+            <tr><td class="en">Know your customer (KYC)</td><td class="ar">اعرف عميلك</td></tr>
+            <tr><td class="en">Suspicious transaction report</td><td class="ar">تقرير معاملة مشتبه بها</td></tr>
+            <tr><td class="en">Escalated complaint</td><td class="ar">شكوى متصاعدة</td></tr>
+            <tr><td class="en">Service level agreement</td><td class="ar">اتفاقية مستوى الخدمة</td></tr>
+            <tr><td class="en">Net carrying amount</td><td class="ar">صافي القيمة الدفترية</td></tr>
+            </tbody></table>
+        </div>
+      </div>
+
+      <div class="video-box">
+        <h3>نماذج فيديو منشورة</h3>
+        <p>مقاطع كاملة من إنتاجي على القناة: <a href="https://www.youtube.com/@anzalassakina" target="_blank" rel="noopener">youtube.com/@anzalassakina</a></p>
+        <div class="specs">
+          <div><b>المواصفات</b>رأسي 9:16 · من 45 إلى 90 ثانية · كابشن عربي محروق</div>
+          <div><b>التسليم</b>ملف MP4 + ملف ترجمة SRT + صورة غلاف · خلال يومين</div>
+          <div><b>الأدوات</b>Google Flow وVeo · Kling · CapCut</div>
+          <div><b>المحتوى</b>محتوى عربي موجّه للجمهور العربي، بترجمة إنجليزية تحت الفيديو</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2><span class="num">03</span>طريقة العمل</h2>
+      <p class="sub">أربع خطوات ثابتة في كل مشروع، قصيرًا كان أو طويلًا.</p>
+      <ol class="steps">
+        <li><b>قراءة المصدر أولًا:</b> تحديد نوع المستند والجهة الموجَّه إليها، واستخراج المصطلحات الثابتة قبل الترجمة.</li>
+        <li><b>مسودة كاملة:</b> ترجمة المعنى والالتزام معًا — «shall» ليست «سوف»، و«يوم عمل» ليست «يوم».</li>
+        <li><b>مراجعة مقابل المصدر:</b> كل رقم ومبلغ وتاريخ واسم يُقابل بالمصدر حرفيًا، وكل مصطلح يُقابل بجدول المصطلحات.</li>
+        <li><b>التسليم:</b> Word أو PDF، مع قائمة مصطلحات وأي ملاحظة على غموض في النص المصدر.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <h2><span class="num">04</span>الأسعار</h2>
+      <p class="sub">سعر واضح قبل البدء، بلا مفاجآت في النهاية.</p>
+      <div class="table-scroll">
+        <table class="price-table">
+          <tr>
+            <td class="svc">مونتاج شورت عربي</td>
+            <td class="amt"><b>20 دولارًا</b> للشورت الواحد، حتى 90 ثانية — تسليم يومين، وتعديلان. باقات متعددة: 25 / 45 / 80 دولارًا.</td>
+          </tr>
+          <tr>
+            <td class="svc">ترجمة إنجليزي ↔ عربي</td>
+            <td class="amt"><b>10 دولارات لكل 1000 كلمة</b> للمستندات المصرفية والمالية والقانونية · <b>8 دولارات</b> للمحتوى العام. المراجعة مقابل المصدر داخلة في الشغل. المستند حتى 3 صفحات خلال 24 ساعة.</td>
+          </tr>
+          <tr>
+            <td class="svc">كتابة محتوى مالي عربي</td>
+            <td class="amt"><b>30 دولارًا</b> للمقال 1000 كلمة، وأكثر للشغل الذي يحتاج بحثًا — يُسعَّر حسب الطلب.</td>
+          </tr>
+          <tr>
+            <td class="svc">دعم عمليات مصرفية</td>
+            <td class="amt">بالساعة، <b>لا تقل عن 15 دولارًا</b> — يُسعَّر حسب نطاق المهمة.</td>
+          </tr>
+        </table>
+      </div>
+      <p class="price-note">الأسعار بالدولار الأمريكي، والدفع عبر منصة العمل الحر أو تحويل بنكي. الشغل المالي المتخصص يُسعَّر حسب الطلب، والمشاريع الكبيرة بجدول زمني متفق عليه قبل البدء.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2><span class="num">05</span>تواصل</h2>
+      <p class="sub">ابعت المستند أو وصف الشغل، وأرد عليك بعرض سعر ومدة تسليم واضحة.</p>
+      <div class="contact-grid">
+        <ul class="contact-list">
+          <li><span class="k">الموبايل / واتساب</span><span class="v">+20 114 223 8253</span></li>
+          <li><span class="k">البريد</span><span class="v">yasserabouelyazed@gmail.com</span></li>
+          <li><span class="k">لينكدإن</span><span class="v">linkedin.com/in/yasser-yazed</span></li>
+          <li><span class="k">الموقع</span><span>القاهرة، مصر — توقيت القاهرة (GMT+2)، عمل عن بُعد</span></li>
+        </ul>
+        <div class="big-cta">
+          <p>السرعة في الرد جزء من الشغل: المستند القصير خلال 24 ساعة، والمشروع الأكبر بجدول متفق عليه. لا يُشارك أي مستند أو بيانات عميل مع أي جهة.</p>
+          <div class="cta">
+            <a class="btn primary" href="https://wa.me/201142238253" target="_blank" rel="noopener">واتساب</a>
+            <a class="btn ghost" href="mailto:yasserabouelyazed@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9">إيميل</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ ENGLISH ============ -->
+<div id="lang-en" hidden>
+  <div class="hero" id="top-en">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Banking translation · Financial content · Arabic video</p>
+        <h1>Banking documents translated by someone who works in banking, and Arabic short-form video that holds attention.</h1>
+        <p class="lead">I have worked in operations at the National Bank of Egypt since September 2022, handling escalated customer complaints and card chargebacks under Central Bank of Egypt rules. That is where my translation comes from: a banking text is not translated word by word, but by its exact term and by what that term obliges. I also produce Arabic vertical video from the idea to the final file.</p>
+        <ul class="badges">
+          <li>Arabic — native</li>
+          <li>English — B2, used daily</li>
+          <li>AML and sanctions screening</li>
+          <li>Cairo · remote</li>
+        </ul>
+        <div class="cta">
+          <a class="btn primary" href="https://wa.me/201142238253" target="_blank" rel="noopener">Message me on WhatsApp</a>
+          <a class="btn ghost" href="mailto:yasserabouelyazed@gmail.com?subject=Service%20enquiry">Send an email</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="portrait.jpg" width="480" height="480" alt="Yasser Abou ElYazed" decoding="async">
+        <figcaption>Yasser Abou ElYazed<br>ياسر أبو اليزيد</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="wrap">
+      <ul>
+        <li><b>4 years</b><span>Bank operations, National Bank of Egypt</span></li>
+        <li><b>BCom Accounting</b><span>Cairo University, Very Good with Honours</span></li>
+        <li><b>EBI certified</b><span>Egyptian Banking Institute — credit and SMEs</span></li>
+        <li><b>AML and sanctions</b><span>World AML Academy, 2026</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2><span class="num">01</span>What I do</h2>
+      <p class="sub">Services built on daily work inside a bank, not on a theoretical reading of the terminology.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>Banking and financial translation — English into Arabic</h3>
+          <p>Regulatory instructions, notes to the financial statements, complaint and chargeback letters, policies and procedures, reports and correspondence. One term from the first page to the last, with every figure and date checked against the source.</p>
+        </div>
+        <div class="card">
+          <h3>Translation review</h3>
+          <p>Line-by-line comparison against the source: term, figure, amount, date and entity name. Plus the Arabic display side — direction, numerals and sentences that do not read the way they should.</p>
+        </div>
+        <div class="card">
+          <h3>Arabic financial writing</h3>
+          <p>Articles, explainers and financial reports in Arabic for a non-specialist reader: a product explained, a process described, a report made readable. Sourced, without hype and without promises.</p>
+        </div>
+        <div class="card">
+          <h3>Arabic short-form video</h3>
+          <p>From idea and script to shots, edit and burned-in captions, with an English subtitle track for the religious or financial term, reviewed before delivery. Vertical 9:16, 45 to 90 seconds.</p>
+        </div>
+        <div class="card wide">
+          <h3>Bank operations support</h3>
+          <p>Handling escalated complaints, preparing card transaction disputes and chargeback requests, and drafting written responses that follow the regulatory instructions — for banks, payment companies and merchants that deal with card disputes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="samples">
+    <div class="wrap">
+      <h2><span class="num">02</span>Work samples</h2>
+      <p class="sub">Three English texts written for this page in the style of the documents I work with daily, each with my Arabic translation and a note on the choices. They are not official documents, do not come from any bank or institution, and carry no real reference numbers or signatures.</p>
+
+      <details class="sample" open>
+        <summary><span class="t">Sample 1 — Regulatory instruction on handling customer complaints</span><span class="k">EN → AR · regulatory</span></summary>
+        <div class="sample-body">
+          <div class="src">
+            <span class="lbl">Source — English</span>
+            Instruction — Handling of Customer Complaints<br>
+            To: All banks operating in the Arab Republic of Egypt<br>
+            Subject: Maximum periods for settling customer complaints<br><br>
+            With reference to the instructions on the protection of users of financial services, banks shall observe the following:<br>
+            1. Every complaint received through any channel shall be recorded in a central register on the day of receipt, and the complainant shall be given a unique reference number.<br>
+            2. Complaints shall be settled within fifteen working days of registration. Where settlement requires a longer period, the bank shall notify the complainant in writing before that period expires, stating the reasons and the expected date of settlement.<br>
+            3. Complaints referred by the Central Bank shall be answered within five working days of receipt of the referral, whether or not the complaint has already been closed.<br>
+            4. Banks shall submit to the Central Bank a quarterly report within fifteen days of the end of each quarter, showing the number of complaints received, settled and outstanding, classified by product and by channel.<br>
+            5. This instruction shall enter into force on the first day of the month following its publication.
+          </div>
+          <div class="tgt">
+            <span class="lbl">Translation — Arabic</span>
+            <p dir="rtl">تعليمات بشأن معالجة شكاوى العملاء<br>إلى: جميع البنوك العاملة في جمهورية مصر العربية<br>الموضوع: الحدود الزمنية القصوى لتسوية شكاوى العملاء</p>
+            <p dir="rtl">بالإشارة إلى التعليمات الخاصة بحماية مستخدمي الخدمات المالية، يُطلب من البنوك مراعاة ما يلي:</p>
+            <p dir="rtl">١. تُقيَّد كل شكوى تُستلم عبر أي قناة في سجل مركزي في يوم استلامها، ويُمنح صاحب الشكوى رقمًا مرجعيًا فريدًا.</p>
+            <p dir="rtl">٢. تُسوَّى الشكاوى خلال خمسة عشر يوم عمل من تاريخ القيد. وإذا استلزمت التسوية مدة أطول، وجب على البنك إخطار صاحب الشكوى كتابيًا قبل انقضاء تلك المدة، مع بيان الأسباب والتاريخ المتوقع للتسوية.</p>
+            <p dir="rtl">٣. تُستجاب الشكاوى المحالة من البنك المركزي خلال خمسة أيام عمل من تاريخ استلام الإحالة، سواء أُغلقت الشكوى من قبل أم لم تُغلق.</p>
+            <p dir="rtl">٤. تُقدم البنوك إلى البنك المركزي تقريرًا ربع سنوي خلال خمسة عشر يومًا من نهاية كل ربع سنة، يتضمن عدد الشكاوى المستلمة والمُسوّاة والمعلقة، مصنفة حسب المنتج وحسب القناة.</p>
+            <p dir="rtl">٥. يُعمل بأحكام هذه التعليمات اعتبارًا من أول يوم من الشهر التالي لتاريخ نشرها.</p>
+          </div>
+          <div class="note"><b>Why this translation:</b> “shall” in a regulatory text is an obligation, not a future tense, so it becomes «يُطلب من», «وجب» or «تُسوَّى» depending on position; “working days” is «أيام عمل» because the deadline runs in working days, not calendar days; and “settled” is «تُسوَّى», not «تُحل», because in Egyptian banking usage settlement is the final closing of the complaint.</div>
+        </div>
+      </details>
+
+      <details class="sample">
+        <summary><span class="t">Sample 2 — Letter disputing card transactions and requesting a chargeback</span><span class="k">EN → AR · banking correspondence</span></summary>
+        <div class="sample-body">
+          <div class="src">
+            <span class="lbl">Source — English</span>
+            Dear Sirs,<br>
+            Account: current account no. 0123-4567-8901<br>
+            Card: Visa debit ending 4417<br>
+            Subject: Dispute of transactions and request for chargeback<br><br>
+            I am writing to dispute three card transactions posted to my account on 14 November 2026, totalling EGP 18,400, which I did not authorise. The merchant, whose descriptor appears as “GLOBAL DIGITAL SVCS”, debited the card on 11, 12 and 14 November for amounts of EGP 6,000, EGP 5,900 and EGP 6,500.<br><br>
+            I contacted the bank’s call centre on 15 November and was given reference 4471982. I was told the matter would be investigated within ten working days, but I have received no response and the amounts remain debited.<br><br>
+            I therefore request that the transactions be treated as unauthorised, that provisional credit be applied while the investigation is under way, and that the matter be raised with the card scheme as a chargeback if the merchant does not substantiate the transactions within the prescribed period. I attach the statement pages and my written statement. Please confirm receipt in writing and provide a case reference.<br><br>
+            Yours faithfully,
+          </div>
+          <div class="tgt">
+            <span class="lbl">Translation — Arabic</span>
+            <p dir="rtl">السادة/ البنك المحترمين،<br>الحساب: حساب جارٍ رقم 0123-4567-8901<br>البطاقة: بطاقة خصم فيزا تنتهي بالأرقام 4417<br>الموضوع: الاعتراض على معاملات بالبطاقة وطلب رد المبلغ</p>
+            <p dir="rtl">أتوجه إليكم بالاعتراض على ثلاث معاملات مسجلة على حسابي في 14 نوفمبر 2026 بإجمالي 18,400 جنيهًا مصريًا لم أُصرّح بها. وقد خصم التاجر، الذي يظهر وصفه في الكشف باسم «GLOBAL DIGITAL SVCS»، من البطاقة في 11 و12 و14 نوفمبر مبالغ 6,000 و5,900 و6,500 جنيه على الترتيب.</p>
+            <p dir="rtl">وقد تواصلت مع مركز الاتصال بالبنك في 15 نوفمبر وحصلت على الرقم المرجعي 4471982، وأُبلغت بأن الموضوع سيُبحث خلال عشرة أيام عمل، إلا أنني لم أتلقَّ أي رد، والمبالغ ما زالت مخصومة.</p>
+            <p dir="rtl">لذا أطلب اعتبار المعاملات غير مصرَّح بها، وإضافة رصيد مؤقت لحين انتهاء البحث، وإحالة الموضوع إلى نظام البطاقات كطلب رد مبلغ إذا لم يقدم التاجر ما يثبت صحة المعاملات خلال المدة المقررة. أُرفق صفحات الكشف وإفادة مكتوبة مني. برجاء تأكيد الاستلام كتابيًا وتزويدي برقم القضية.</p>
+            <p dir="rtl">وتفضلوا بقبول فائق الاحترام،</p>
+          </div>
+          <div class="note"><b>Why this translation:</b> the English term “chargeback” is kept next to «رد المبلغ» because the customer may meet either; “provisional credit” is «رصيد مؤقت», the term Egyptian banks actually use; and the account number keeps its grouping untouched, because Arabic direction reverses digit groups unless it is set explicitly.</div>
+        </div>
+      </details>
+
+      <details class="sample">
+        <summary><span class="t">Sample 3 — Note to the financial statements</span><span class="k">EN → AR · financial reporting</span></summary>
+        <div class="sample-body">
+          <div class="src">
+            <span class="lbl">Source — English</span>
+            Note 14 — Impairment of credit facilities<br><br>
+            The Group applies a three-stage approach to the measurement of expected credit losses (ECL).<br>
+            Stage 1 comprises facilities that have not deteriorated significantly since initial recognition; a twelve-month ECL is recognised, amounting to EGP 1.24 billion at 31 December 2025 (2024: EGP 1.08 billion).<br>
+            Stage 2 comprises facilities that have deteriorated significantly but are not credit-impaired; lifetime ECL is recognised, amounting to EGP 3.61 billion (2024: EGP 3.35 billion).<br>
+            Stage 3 comprises facilities that are credit-impaired; lifetime ECL is recognised, amounting to EGP 5.92 billion (2024: EGP 6.10 billion). Interest income on Stage 3 facilities is calculated on the net carrying amount.<br>
+            The assessment of significant increase in credit risk is based on quantitative and qualitative indicators, including days past due of thirty days, restructuring, and deterioration in the obligor’s internal rating by two grades or more.<br>
+            The provision charge for the year amounted to EGP 1.15 billion (2024: EGP 0.94 billion), of which EGP 0.38 billion relates to new facilities and EGP 0.77 billion to the reassessment of existing exposures.
+          </div>
+          <div class="tgt">
+            <span class="lbl">Translation — Arabic</span>
+            <p dir="rtl">إيضاح 14 — هبوط قيمة التسهيلات الائتمانية</p>
+            <p dir="rtl">تطبق المجموعة منهجًا من ثلاث مراحل لقياس الخسائر الائتمانية المتوقعة.</p>
+            <p dir="rtl">تشمل المرحلة الأولى التسهيلات التي لم يحدث لها تدهور جوهري منذ الاعتراف المبدئي، ويُعترف لها بخسائر ائتمانية متوقعة لمدة اثني عشر شهرًا بلغت 1.24 مليار جنيه في 31 ديسمبر 2025 (2024: 1.08 مليار جنيه).</p>
+            <p dir="rtl">وتشمل المرحلة الثانية التسهيلات التي حدث لها تدهور جوهري دون أن تكون متعثرة، ويُعترف لها بخسائر ائتمانية متوقعة على مدى العمر بلغت 3.61 مليار جنيه (2024: 3.35 مليار جنيه).</p>
+            <p dir="rtl">وتشمل المرحلة الثالثة التسهيلات المتعثرة، ويُعترف لها بخسائر ائتمانية متوقعة على مدى العمر بلغت 5.92 مليار جنيه (2024: 6.10 مليار جنيه)، ويُحسب إيراد الفوائد على تلك التسهيلات على أساس صافي القيمة الدفترية.</p>
+            <p dir="rtl">ويقوم تقييم الزيادة الجوهرية في المخاطر الائتمانية على مؤشرات كمية ونوعية، منها تجاوز مدة السداد ثلاثين يومًا، وإعادة الهيكلة، وانخفاض التصنيف الداخلي للعميل بدرجتين أو أكثر.</p>
+            <p dir="rtl">وقد بلغ عبء المخصصات عن السنة 1.15 مليار جنيه (2024: 0.94 مليار جنيه)، منه 0.38 مليار جنيه عن تسهيلات جديدة و0.77 مليار جنيه عن إعادة تقييم التعرضات القائمة.</p>
+          </div>
+          <div class="note"><b>Why this translation:</b> “impairment” is «هبوط القيمة», the term used in Egyptian and international standards; “credit-impaired” is «متعثرة», not «ضعيفة ائتمانيًا»; “lifetime ECL” is «على مدى العمر»; and figures stay in Latin numerals as they appear in Egyptian statements, with the comparative year kept in brackets.</div>
+        </div>
+      </details>
+
+      <div class="terms-wrap">
+        <h3>Terminology I work with</h3>
+        <p class="sub" style="margin-bottom:16px">An extract from the term sheet that comes with any banking or financial project, so the term stays the same from the first page to the last.</p>
+        <div class="table-scroll">
+          <table class="terms">
+            <thead><tr><th class="h-en">English</th><th class="h-ar">Arabic</th></tr></thead>
+            <tbody>
+            <tr><td class="en">Chargeback</td><td class="ar">رد المبلغ (Chargeback)</td></tr>
+            <tr><td class="en">Provisional credit</td><td class="ar">رصيد مؤقت</td></tr>
+            <tr><td class="en">Expected credit loss (ECL)</td><td class="ar">الخسائر الائتمانية المتوقعة</td></tr>
+            <tr><td class="en">Impairment</td><td class="ar">هبوط القيمة</td></tr>
+            <tr><td class="en">Credit-impaired</td><td class="ar">متعثرة</td></tr>
+            <tr><td class="en">Days past due</td><td class="ar">مدة تجاوز السداد</td></tr>
+            <tr><td class="en">Sanctions screening</td><td class="ar">فحص قوائم العقوبات</td></tr>
+            <tr><td class="en">Know your customer (KYC)</td><td class="ar">اعرف عميلك</td></tr>
+            <tr><td class="en">Suspicious transaction report</td><td class="ar">تقرير معاملة مشتبه بها</td></tr>
+            <tr><td class="en">Escalated complaint</td><td class="ar">شكوى متصاعدة</td></tr>
+            <tr><td class="en">Service level agreement</td><td class="ar">اتفاقية مستوى الخدمة</td></tr>
+            <tr><td class="en">Net carrying amount</td><td class="ar">صافي القيمة الدفترية</td></tr>
+            </tbody></table>
+        </div>
+      </div>
+
+      <div class="video-box">
+        <h3>Published video work</h3>
+        <p>Full clips produced by me on the channel: <a href="https://www.youtube.com/@anzalassakina" target="_blank" rel="noopener">youtube.com/@anzalassakina</a></p>
+        <div class="specs">
+          <div><b>Specs</b>Vertical 9:16 · 45 to 90 seconds · burned Arabic captions</div>
+          <div><b>Delivery</b>MP4 + SRT subtitle file + cover image · two working days</div>
+          <div><b>Tools</b>Google Flow and Veo · Kling · CapCut</div>
+          <div><b>Content</b>Arabic content for an Arabic audience, with English subtitles</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2><span class="num">03</span>How I work</h2>
+      <p class="sub">Four steps, the same on every project, short or long.</p>
+      <ol class="steps">
+        <li><b>Read the source first:</b> identify the document type and its addressee, and fix the terminology before translating a line.</li>
+        <li><b>A complete draft:</b> meaning and obligation together — “shall” is not “will”, and “working day” is not “day”.</li>
+        <li><b>Review against the source:</b> every figure, amount, date and name compared literally, every term checked against the term sheet.</li>
+        <li><b>Delivery:</b> Word or PDF, with the term sheet and a note on anything ambiguous in the source.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <h2><span class="num">04</span>Prices</h2>
+      <p class="sub">A clear price before we start, with no surprises at the end.</p>
+      <div class="table-scroll">
+        <table class="price-table">
+          <tr>
+            <td class="svc">Arabic short-form edit</td>
+            <td class="amt"><b>$20</b> per short, up to 90 seconds — two-day delivery, two revisions. Multi-video packages: $25 / $45 / $80.</td>
+          </tr>
+          <tr>
+            <td class="svc">English ↔ Arabic translation</td>
+            <td class="amt"><b>$10 per 1,000 words</b> for banking, financial and legal documents · <b>$8</b> per 1,000 for general content. Review against the source is included. Documents up to 3 pages within 24 hours.</td>
+          </tr>
+          <tr>
+            <td class="svc">Arabic financial writing</td>
+            <td class="amt"><b>$30</b> for a 1,000-word piece, more for research-heavy work — priced on the brief.</td>
+          </tr>
+          <tr>
+            <td class="svc">Bank operations support</td>
+            <td class="amt">Hourly, <b>never below $15</b> — priced on the scope of the task.</td>
+          </tr>
+        </table>
+      </div>
+      <p class="price-note">Prices are in US dollars. Payment through a freelance platform or by bank transfer. Specialist finance work is priced on the brief, and larger projects run on a schedule agreed in advance.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2><span class="num">05</span>Contact</h2>
+      <p class="sub">Send the document or a description of the work, and you get a quote and a delivery date back.</p>
+      <div class="contact-grid">
+        <ul class="contact-list">
+          <li><span class="k">Phone / WhatsApp</span><span class="v">+20 114 223 8253</span></li>
+          <li><span class="k">Email</span><span class="v">yasserabouelyazed@gmail.com</span></li>
+          <li><span class="k">LinkedIn</span><span class="v">linkedin.com/in/yasser-yazed</span></li>
+          <li><span class="k">Based in</span><span>Cairo, Egypt (GMT+2), working remotely</span></li>
+        </ul>
+        <div class="big-cta">
+          <p>A fast reply is part of the job: short documents within 24 hours, larger projects on an agreed schedule. No document or client data is shared with anyone.</p>
+          <div class="cta">
+            <a class="btn primary" href="https://wa.me/201142238253" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn ghost" href="mailto:yasserabouelyazed@gmail.com?subject=Service%20enquiry">Email</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>ياسر أبو اليزيد — Yasser Abou ElYazed · القاهرة، مصر</span>
+    <span>النصوص الإنجليزية في النماذج مكتوبة للعرض وليست مستندات رسمية.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('langbtn');
+  var ar=document.getElementById('lang-ar'), en=document.getElementById('lang-en');
+  var navAr=document.getElementById('nav-ar'), navEn=document.getElementById('nav-en');
+  var brand=document.getElementById('brandname');
+  var html=document.documentElement;
+  function set(lang){
+    var isAr = lang==='ar';
+    ar.hidden=!isAr; en.hidden=isAr;
+    navAr.hidden=!isAr; navEn.hidden=isAr;
+    html.lang=isAr?'ar':'en';
+    html.dir=isAr?'rtl':'ltr';
+    brand.textContent=isAr?'ياسر أبو اليزيد':'Yasser Abou ElYazed';
+    btn.textContent=isAr?'English':'العربية';
+    btn.setAttribute('aria-label', isAr?'Switch to English':'التبديل إلى العربية');
+    try{localStorage.setItem('lang',lang);}catch(e){}
+  }
+  btn.addEventListener('click',function(){
+    set(html.lang==='ar'?'en':'ar');
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  var saved=null;
+  try{saved=localStorage.getItem('lang');}catch(e){}
+  if(/[?&]lang=en/.test(location.search)){saved='en';}
+  if(/[?&]lang=ar/.test(location.search)){saved='ar';}
+  if(saved==='en'){set('en');}
+})();
+</script>
+</body>
+</html>
